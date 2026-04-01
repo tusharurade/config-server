@@ -1,4 +1,4 @@
-package com.example.config_server;
+package com.ecommerce.configServer;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
